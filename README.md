@@ -1,0 +1,1 @@
+# cognitive-ai-hackathon-2025-team-accelera
